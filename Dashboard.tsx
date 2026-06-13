@@ -5,7 +5,7 @@ import axios from 'axios';
 interface SalesData {
   id: number;
   month: string;
-  revenue: number;
+  revenue: num   ber;
   growth: number;
   target: number;
   variance: number;
